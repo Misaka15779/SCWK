@@ -1,0 +1,23 @@
+--cpu Cortex-M3
+"no.4.task3.part2\startup_stm32f103xb.o"
+"no.4.task3.part2\main.o"
+"no.4.task3.part2\stm32f1xx_it.o"
+"no.4.task3.part2\stm32f1xx_hal_msp.o"
+"no.4.task3.part2\stm32f1xx_hal_gpio_ex.o"
+"no.4.task3.part2\stm32f1xx_hal_can.o"
+"no.4.task3.part2\stm32f1xx_hal.o"
+"no.4.task3.part2\stm32f1xx_hal_rcc.o"
+"no.4.task3.part2\stm32f1xx_hal_rcc_ex.o"
+"no.4.task3.part2\stm32f1xx_hal_gpio.o"
+"no.4.task3.part2\stm32f1xx_hal_dma.o"
+"no.4.task3.part2\stm32f1xx_hal_cortex.o"
+"no.4.task3.part2\stm32f1xx_hal_pwr.o"
+"no.4.task3.part2\stm32f1xx_hal_flash.o"
+"no.4.task3.part2\stm32f1xx_hal_flash_ex.o"
+"no.4.task3.part2\stm32f1xx_hal_exti.o"
+"no.4.task3.part2\system_stm32f1xx.o"
+"no.4.task3.part2\bsp_can.o"
+--strict --scatter "No.4.task3.part2\No_4_task3_part2.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "No_4_task3_part2.map" -o No.4.task3.part2\No_4_task3_part2.axf
